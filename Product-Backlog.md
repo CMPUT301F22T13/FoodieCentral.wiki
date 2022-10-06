@@ -8,7 +8,7 @@ Risk Level: Low
 
 Risk Level: Low
 
-1. ** US 01.03.01:**
+1. **US 01.03.01:**
 **As a meal planner, I want to edit the details of an ingredient.**
 
 Risk Level: Low
