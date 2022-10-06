@@ -21,4 +21,4 @@ Risk Level: Low
 2. **US 01.04.01**
 **As a meal planner, I want to delete an ingredient.**
 
-Risk Level: Medium
+Risk Level: Low
