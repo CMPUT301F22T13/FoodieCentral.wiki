@@ -1,4 +1,4 @@
-**Ingredient Storage**
+### **Ingredient Storage**
 
 1. **US 01.01.01:**
 **As a meal planner, I want to add an ingredient, with a brief description, best before date, location, amount, unit, and ingredient category.**
@@ -28,7 +28,7 @@ Risk Level: Low
 **US 01.06.01:**
 **As a meal planner, I want to sort the list of ingredients by description, best before date, location, and ingredient category.**
 
-**Recipes**
+### **Recipes**
 
 **US 02.01.01:**
 **As a meal planner, I want to add a recipe, with title, preparation time, number of servings, recipe category, comments, photograph, and list of ingredients.**
@@ -54,7 +54,7 @@ Risk Level: Low
 **US 02.08.01:**
 **As a meal planner, I want to sort the list of recipes by title, preparation time, number of servings, or recipe category.**
 
-**Meal Plan**
+### **Meal Plan**
 
 **US 03.01.01:**
 **As a meal planner, I want to make a meal plan, for several upcoming days of meals, based on choosing from my recipes or individually from my ingredient storage.**
@@ -62,7 +62,7 @@ Risk Level: Low
 **US 03.02.01:**
 **As a meal planner, I want to scale my recipes to adjust the number of servings for the meal plan.**
 
-**Shopping List**
+### **Shopping List**
 
 **US 04.01.01:**
 **As a meal planner, I want to view a shopping list of ingredients that I need to buy, based on my ingredient storage and meal plan.**
