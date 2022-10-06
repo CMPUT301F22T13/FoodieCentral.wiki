@@ -13,12 +13,12 @@ Risk Level: Low
 
 Risk Level: Low
 
-1. **US 01.05.01**
-**As a meal planner, I want to see a list of my ingredients.**
+2. **US 01.04.01**
+**As a meal planner, I want to delete an ingredient.**
 
 Risk Level: Low
 
-2. **US 01.04.01**
-**As a meal planner, I want to delete an ingredient.**
+1. **US 01.05.01**
+**As a meal planner, I want to see a list of my ingredients.**
 
 Risk Level: Low
