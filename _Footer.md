@@ -1,0 +1,39 @@
+Meeting agenda October 13, 2022:
+
+Review Project Backlog for October 14 deliverable 
+Review CRC cards for October 14 deliverable 
+Review UI implementation for October 14 deliverable 
+Clarify additional questions
+
+Questions:
+
+
+
+
+Project backlog:
+
+
+
+UI implementation :
+
+
+Ingredients:
+
+How should we comment our UI implementation?
+US 01.06.01 - under the sorting for field, how do we sort by description?
+US 01.01.01 is the unit field a count category (number of items), or is the weight category (pounds, kg, grams) similarly, is the amount field a count category ($), or is it a weight category?
+In our implementation of ingredients, we have made it so that a user can’t add a new ingredient if they haven't completed four required fields (name, description, category and image) - is this approach correct? As per US 04.05.01, a user does not have to complete all the fields when adding a new ingredient. 
+
+Recipes:
+
+
+
+Shopping list:
+
+
+
+Meal plan:
+
+
+
+CRC Cards:
