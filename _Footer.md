@@ -16,6 +16,8 @@ Project backlog:
 
 UI implementation :
 
+Are we looking at unit as kg or as a number? For physical items like vegetables and fruits, its easy to work with whole numbers, but condiments will require kgs and so on. What do we consider amounts? $ or quantity?
+
 
 Ingredients:
 
