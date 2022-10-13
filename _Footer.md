@@ -1,9 +1,9 @@
 Meeting agenda October 13, 2022:
 
-Review Project Backlog for October 14 deliverable 
-Review CRC cards for October 14 deliverable 
-Review UI implementation for October 14 deliverable 
-Clarify additional questions
+1) Review Project Backlog for October 14 deliverable 
+2) Review CRC cards for October 14 deliverable 
+3) Review UI implementation for October 14 deliverable 
+4) Clarify additional questions
 
 Questions:
 
