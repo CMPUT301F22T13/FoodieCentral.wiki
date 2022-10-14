@@ -30,7 +30,7 @@ How we divided up the work for Project Part 2:
 3) Review UI implementation for October 14 deliverable 
 4) Clarify additional questions
 
-**Questions & Feedback**
+_Questions & Feedback_
 Project backlog:
 
 UI implementation :
