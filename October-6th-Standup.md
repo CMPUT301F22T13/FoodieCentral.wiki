@@ -13,6 +13,5 @@ GUI: Shiv, Neville, Ishaan
 
 Planned to meet before next standup to review and provide feedback on each others work 
 
-**Attendance**
-In Attendance:
+**Attendance:**
 Scott, Logan, Shiv, Neville, Ishaan, Samir
