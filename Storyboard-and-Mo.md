@@ -1,3 +1,5 @@
+NOTE: Please zoom in to see some of the text!
+
 Title Screen:
 
 ![Title Screen](https://user-images.githubusercontent.com/71734306/195949773-6b8d4e5e-7e6b-4b7d-b09b-cafd8213589c.png)
