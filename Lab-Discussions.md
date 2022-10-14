@@ -53,7 +53,6 @@ CRC Cards:
 Feedback provided from TA - Must be more descriptive attributes and methods must be able to be derived from the responsibilities section of the CRC cards
 
 
-**Attendance**
 In Attendance: 
 * Scott
 * Samir
