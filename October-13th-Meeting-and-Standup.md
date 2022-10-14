@@ -28,12 +28,12 @@ Feedback provided from TA: Must be more descriptive attributes and methods must 
 
 **Attendance**
 In Attendance: 
-Scott /n
-Samir /n
-Neville /n
-Shiv /n
+Scott,
+Samir, 
+Neville, 
+Shiv 
 
 Not in Attendance: 
-Logan - Chem Midterm
+Logan - Chem Midterm,
 Ishaan - Personal emergency
 
