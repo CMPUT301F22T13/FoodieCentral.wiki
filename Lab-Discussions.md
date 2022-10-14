@@ -54,12 +54,12 @@ Feedback provided from TA - Must be more descriptive attributes and methods must
 
 
 **Attendance**
-* In Attendance: 
+In Attendance: 
 * Scott
 * Samir
 * Neville
 * Shiv 
 
-* Not in Attendance: 
+Not in Attendance: 
 * Logan - Chem Midterm,
 * Ishaan - Personal emergency
