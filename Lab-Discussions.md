@@ -25,7 +25,6 @@ How we divided up the work for Project Part 2:
 
 
 **Lab on Oct 13:**
-**Meeting agenda October 13, 2022**
 1) Review Project Backlog for October 14 deliverable 
 2) Review CRC cards for October 14 deliverable 
 3) Review UI implementation for October 14 deliverable 
