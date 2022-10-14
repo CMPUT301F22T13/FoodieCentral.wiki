@@ -18,3 +18,7 @@ Meeting Minutes: 44 Minutes
    * Provided feedback on GUI: Thought there could be some directional arrows to better direct the user flow
    * Provided feedback on CRC: Thought they could use more detail
 
+* Shiv:
+   * Provided feedback on the GUI - Mentioned that we need to have some structure to the flow. Also, need to incorporate comments on each process being done.
+   * Provided feedback on CRC cards - Liked the breakdown of items into classes. This will make editing the classes easier without disturbing the entire program.
+
