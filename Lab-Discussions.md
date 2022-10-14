@@ -31,6 +31,7 @@ How we divided up the work for Project Part 2:
 4) Clarify additional questions
 
 _Questions & Feedback_
+
 Project backlog:
 
 UI implementation :
