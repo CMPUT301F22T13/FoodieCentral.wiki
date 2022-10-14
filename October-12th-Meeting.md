@@ -14,4 +14,7 @@ Meeting Minutes: 44 Minutes
    * Provided feedback on the CRC cards - Liked that responsibilities are tied to specific user stories. This makes user story aggregation and solving a lot simpler and manageable 
    * Provided feedback on Project Backlog - A big fan of the brief description attached to every backlog task. This helps to give a high-level understanding of what needs to be done and what the specific ask is from the user
 
+* Samir:
+   * Provided feedback on GUI: Thought there could be some directional arrows to better direct the user flow
+   * Provided feedback on CRC: Thought they could use more detail
 
