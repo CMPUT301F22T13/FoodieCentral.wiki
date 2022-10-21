@@ -39,3 +39,63 @@ Next meeting agenda:
 
 
 
+JSON example for potential firebase configuration
+~~~
+{
+    "ingredients": [
+    { 
+        "id": 1,
+        "name": "chicken",
+        "description": "long and orange",
+        "photo": "path to pic"
+    },
+    { 
+        "id": 2,
+        "name": "rice",
+        "description": "long and orange",
+        "photo": "path to pic"
+    }],
+
+    "recipes": [
+        { 
+            "id": 1,
+            "name": "chicken&rice",
+            "instructions": "Cook chicken - mix with rice",
+            "ingredints": [      
+                {
+                    "ingredientId": 1,
+                    "quantity": 2
+                },
+                {
+                    "ingredientId": 2,
+                    "quantity": 4
+                }
+            ]
+        }
+    ],
+
+    "ingredientStorage": [
+        { 
+            "id": 1,
+            "bbfd": "2022-10-05",
+            "quanity": 4,
+            "ingredientId": 1
+        },
+        { 
+            "id": 2,
+            "bbfd": "2022-10-09",
+            "quanity": 1,
+            "ingredientId": 1
+        },
+        { 
+            "id": 3,
+            "bbfd": "2023-11-09",
+            "quanity": 2,
+            "ingredientId": 2
+        }
+    
+    ]
+
+
+
+}
