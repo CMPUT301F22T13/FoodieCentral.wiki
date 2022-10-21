@@ -1,5 +1,5 @@
 CMPUT 301 October 12 meeting minutes:
-
+2:30PM - 4:30PM
 
 Guide to app architecture: https://developer.android.com/topic/architecture
 
