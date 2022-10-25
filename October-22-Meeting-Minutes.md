@@ -6,6 +6,15 @@ Made new tickets with sub-task checklists for Sprint 1
 
 Assigned tickets to everyone for Sprint 1
 
+Attendees:
+Neville Albuquerque
+Samir Raza
+Logan Thimer
+Scott Gebert
+Shiv Chopra
+
+Ishaan Rehmani was absent due to prior commitments.
+
 UML:
 
 ![image](https://user-images.githubusercontent.com/71734306/197884250-d9a90ed5-cb72-4182-bfe6-17ee307a7b0d.png)
