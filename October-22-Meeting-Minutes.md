@@ -15,6 +15,8 @@ Shiv Chopra
 
 Ishaan Rehmani was absent due to prior commitments.
 
+Meeting duration: 2 hours
+
 UML:
 
 ![image](https://user-images.githubusercontent.com/71734306/197884250-d9a90ed5-cb72-4182-bfe6-17ee307a7b0d.png)
