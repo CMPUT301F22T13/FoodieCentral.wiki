@@ -34,6 +34,8 @@ Scott Gebert
 Shiv Chopra
 Ishaan Rehmani
 
+Meeting duration - 2.5 hours
+
 Picture of UML:
 ![UML1](https://user-images.githubusercontent.com/71734306/197883713-94356794-c6b8-4fb1-97e5-6de6a681b664.jpg)
 
