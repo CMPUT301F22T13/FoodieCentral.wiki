@@ -9,3 +9,10 @@ Firebase and Data layer integration:
 - Add functionality recommendation (clarity on child reference) 
 - Delete functionality recommendation (clarity on child reference)
 - Update functionality ->  parameter passing 
+
+
+UML:
+
+- Review UML diagram and get feedback
+
+
