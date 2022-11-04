@@ -55,7 +55,7 @@
 ![Ingredients till deletion](https://user-images.githubusercontent.com/71734306/195949996-78f8dff2-00b5-4d7a-8b6f-971c9d99b1f1.png)
 ![Ingredients till the end](https://user-images.githubusercontent.com/71734306/195949998-9edead97-c0d3-4d1d-b80d-a9303c158361.png)
 
-# Mockups [(external link is here)](https://www.figma.com/file/hqUsn8qaToxPCBFXdxclaa/Meal-Prep-Mockups?node-id=0%3A1)
+# Mockups [(external Figma link is here)](https://www.figma.com/file/hqUsn8qaToxPCBFXdxclaa/Meal-Prep-Mockups?node-id=0%3A1)
 
 ### Ingredients Mockup 1 (Covers: Sorting Ingredients, Viewing Ingredients, Editing Ingredients)
 
