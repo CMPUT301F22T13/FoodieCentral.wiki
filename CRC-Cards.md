@@ -14,6 +14,7 @@
 <img width="521" alt="ingredient-storage-mainfragment" src="https://user-images.githubusercontent.com/114706929/200056196-36e3e7d2-86a1-414c-b26e-b5ded155b834.png">
 <img width="520" alt="add-edit-view-ingredient-fragment" src="https://user-images.githubusercontent.com/114706929/200056223-8d3be4cd-5d0d-4cd5-966c-e95f8ab5de14.png">
 <img width="520" alt="ingredient-list-adapter" src="https://user-images.githubusercontent.com/114706929/200056246-e334755b-7c1f-4cfe-9779-c75897027ea5.png">
+<img width="555" alt="user-authentication-activity" src="https://user-images.githubusercontent.com/63430708/200063931-451646cb-81fa-45bb-9e76-326b6f730394.png">
 <img width="521" alt="recipe-storage-activity" src="https://user-images.githubusercontent.com/114706929/200056268-0a043f8d-ee34-473c-b8d9-cf1ba91d0bba.png">
 <img width="518" alt="recipe-storage-fragment" src="https://user-images.githubusercontent.com/114706929/200056309-b815d8b6-7896-4b8c-9b4f-d3add911aff7.png">
 <img width="520" alt="add-edit-view-recipes-fragment" src="https://user-images.githubusercontent.com/114706929/200056364-e928baf9-ea70-4207-b892-6cdaf72eaa23.png">
