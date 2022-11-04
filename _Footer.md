@@ -1,4 +1,4 @@
-Table of Contents:
+### Table of Contents:
 
 [Home](https://github.com/CMPUT301F22T13/GROUP13-MEAL-PLANNING-PROJECT/wiki)
 
