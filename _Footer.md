@@ -2,7 +2,7 @@
 
 [Home](https://github.com/CMPUT301F22T13/GROUP13-MEAL-PLANNING-PROJECT/wiki)
 
-[UML Diagram](https://github.com/CMPUT301F22T13/GROUP13-MEAL-PLANNING-PROJECT/wiki/Class-Diagram-v1---needs-revision)
+[UML Diagram](https://github.com/CMPUT301F22T13/GROUP13-MEAL-PLANNING-PROJECT/wiki/UML-Class-Diagram-v1)
 
 [CRC Cards](https://github.com/CMPUT301F22T13/GROUP13-MEAL-PLANNING-PROJECT/wiki/CRC-Cards)
 
