@@ -23,3 +23,13 @@
 [October 27 meeting](https://github.com/CMPUT301F22T13/GROUP13-MEAL-PLANNING-PROJECT/wiki/October-27-meeting)
 
 [October 29 meeting minutes](https://github.com/CMPUT301F22T13/GROUP13-MEAL-PLANNING-PROJECT/wiki/October-29th-meeting-minutes)
+
+[November 3rd meeting minutes](https://github.com/CMPUT301F22T13/GROUP13-MEAL-PLANNING-PROJECT/wiki/November-3rd-meeting-minutes)
+
+[November 3rd standup meeting](https://github.com/CMPUT301F22T13/GROUP13-MEAL-PLANNING-PROJECT/wiki/November-3rd-Standup-meeting)
+
+[November 6th meeting minutes](https://github.com/CMPUT301F22T13/GROUP13-MEAL-PLANNING-PROJECT/wiki/November-6th-Meeting-Minutes)
+
+[November 16th meeting minutes](https://github.com/CMPUT301F22T13/GROUP13-MEAL-PLANNING-PROJECT/wiki/November-16th-meeting-minutes)
+
+[November 19th meeting minutes](https://github.com/CMPUT301F22T13/GROUP13-MEAL-PLANNING-PROJECT/wiki/November-19th-meeting-minutes)
