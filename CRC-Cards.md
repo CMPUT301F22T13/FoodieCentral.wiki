@@ -1,4 +1,7 @@
 
+The final version of the CRC Cards is laid out in chronological order starting from Data Layer -> Domain Layer -> UI Layer. The CRC cards include all classes, activities and fragments that were used to construct the project. A downloadable PDF version of the CRC cards is also given below if further detail is required. 
+
+
 ![CRC#1](https://user-images.githubusercontent.com/63430708/204205650-f4aa2902-d0ba-4f26-aef6-48c9833152df.png)
 ![CRC#2](https://user-images.githubusercontent.com/63430708/204205655-85b25b52-2407-490d-8005-a5f12f5882ab.png)
 ![CRC#3](https://user-images.githubusercontent.com/63430708/204205658-43d73257-171a-4e2e-b028-f8cb588d82e8.png)
