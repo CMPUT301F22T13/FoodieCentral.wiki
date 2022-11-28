@@ -2,6 +2,10 @@
 
 # Storyboard[ (external Figma link is here)](https://www.figma.com/file/aNnyyoe332ZY5qEzwLSJWB/Meal-Prep-Storyboard-Updated?node-id=0%3A1)
 
+### Storyboard Overview:
+![image](https://user-images.githubusercontent.com/71734306/204341539-1ec68d1c-e999-432a-be57-ec02bf6ac8f2.png)
+
+
 ### Title Screen:
 ![Title Screen](https://user-images.githubusercontent.com/71734306/200054572-38f53abf-0ae0-4fd8-a63d-145a2b9f6e7b.png)
 
