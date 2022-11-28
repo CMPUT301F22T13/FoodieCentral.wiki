@@ -8,6 +8,8 @@
 
 [Storyboard Mockup and UI](https://github.com/CMPUT301F22T13/GROUP13-MEAL-PLANNING-PROJECT/wiki/Storyboard-and-Mockup-UI)
 
+[Final Demonstration Presentation](https://github.com/CMPUT301F22T13/GROUP13-MEAL-PLANNING-PROJECT/wiki/Final-Demonstration-Presentation)
+
 [Lab Discussions](https://github.com/CMPUT301F22T13/GROUP13-MEAL-PLANNING-PROJECT/wiki/Lab-Discussions)
 
 [October 12th Meeting](https://github.com/CMPUT301F22T13/GROUP13-MEAL-PLANNING-PROJECT/wiki/October-12th-Meeting)
