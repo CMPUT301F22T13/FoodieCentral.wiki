@@ -62,3 +62,19 @@ In Attendance:
 Not in Attendance: 
 * Logan - Chem Midterm,
 * Ishaan - Personal emergency
+
+
+**Lab on Oct 20:**
+1) Get TA feedback on recent progress for project part 3 deliverable
+2) Get feedback on UML, CRC and UI mockup
+3) Discuss the implementation process for recipe and ingredients items including insight on Android three-tier implementation (Data layer, Domain Layer and UI Layer)
+
+
+TA recommendation :
+Ingredient:
+
+Ingredient storage Firebase storage insight, working with collections to add, edit, store and delete ingredient items
+
+Recipes :
+
+S
