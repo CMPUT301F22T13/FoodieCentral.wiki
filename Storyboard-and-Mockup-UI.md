@@ -61,6 +61,10 @@
 
 # Mockups [(external Figma link is here)](https://www.figma.com/file/hqUsn8qaToxPCBFXdxclaa/Meal-Prep-Mockups?node-id=0%3A1)
 
+### Ingredients Mockup 1 Overview (Covers: Sorting Ingredients, Viewing Ingredients, Editing Ingredients)
+
+![image](https://user-images.githubusercontent.com/71734306/204343296-db56bcc5-4ed2-4541-9019-c13350b5add6.png)
+
 ### Ingredients Mockup 1 (Covers: Sorting Ingredients, Viewing Ingredients, Editing Ingredients)
 
 ![Ingredients Mockup 1 1](https://user-images.githubusercontent.com/71734306/200056546-3bea22aa-e331-4553-b567-098a617a8466.png)
@@ -71,6 +75,10 @@
 ![Ingredients Mockup 1 6](https://user-images.githubusercontent.com/71734306/200056542-8acd89b6-cb0d-4cae-a289-bc19dfef6ba9.png)
 ![Ingredients Mockup 1 7](https://user-images.githubusercontent.com/71734306/200056543-345c412a-19b9-4e18-ab96-712d2b02de78.png)
 ![Ingredients Mockup 1 8](https://user-images.githubusercontent.com/71734306/200056544-fa70f93d-d490-4afc-94df-41756f6b09f9.png)
+
+### Ingredients Mockup 2 Overview (Covers: Adding a new ingredient, Deleting Ingredients)
+
+![image](https://user-images.githubusercontent.com/71734306/204343180-5fedef13-4c67-4c4c-997f-95e5e9d8a7f7.png)
 
 ### Ingredients Mockup 2 (Covers: Adding a new Ingredient, Deleting Ingredients)
 
@@ -86,6 +94,10 @@
 ![Ingredients Mockup 2 10](https://user-images.githubusercontent.com/71734306/200057562-39f6d942-9092-4c5d-adcd-9568108cf96b.png)
 ![Ingredients Mockup 2 11](https://user-images.githubusercontent.com/71734306/200057563-f858c154-8f08-4598-b3fa-0a82ccf400d3.png)
 
+### Recipe Mockup 1 Overview (Covers: Sorting Recipes, Viewing Recipes, Editing Recipes)
+
+![image](https://user-images.githubusercontent.com/71734306/204344367-8ab8e255-1f8b-4704-891c-a1cb9bde8826.png)
+
 ### Recipe Mockup 1 (Covers: Sorting Recipes, Viewing Recipes, Editing Recipes)
 
 ![Recipe Mockup 1 1](https://user-images.githubusercontent.com/71734306/200058503-59389834-ccad-42f7-804c-6d9be3d6ee04.png)
@@ -96,6 +108,10 @@
 ![Recipe Mockup 1 6](https://user-images.githubusercontent.com/71734306/200058514-7adeace4-109d-4aab-ba0b-29ea2225d781.png)
 ![Recipe Mockup 1 7](https://user-images.githubusercontent.com/71734306/200058516-d01ef730-0663-4105-acaf-84c6c49e407d.png)
 
+### Recipe Mockup 2 Overview (Covers: Adding a Recipe)
+
+![image](https://user-images.githubusercontent.com/71734306/204344553-0416b04c-935b-483a-9e06-5b3ebc60636b.png)
+
 ### Recipe Mockup 2 (Covers: Adding a Recipe)
 
 ![Recipe Mockup 2 1](https://user-images.githubusercontent.com/71734306/200058642-d4e512aa-5861-47f6-b098-016f17cb20d2.png)
@@ -104,6 +120,9 @@
 ![Recipe Mockup 2 4](https://user-images.githubusercontent.com/71734306/200058649-12555921-b2c4-44d9-93b4-83bc92c4389e.png)
 ![Recipe Mockup 2 5](https://user-images.githubusercontent.com/71734306/200058652-52b2d113-ffe1-40a1-8edf-5d2e61765d88.png)
 
+### Meal Planning Mockup 1 Overview (Covers: Building a Meal Plan through Ingredients)
+
+![image](https://user-images.githubusercontent.com/71734306/204344973-d23b64da-74e6-4527-8de9-53439eea4f26.png)
 
 ### Meal Planning Mockup 1 (Covers: Building a Meal Plan through Ingredients)
 
@@ -112,12 +131,20 @@
 ![Meal Planning 1 3](https://user-images.githubusercontent.com/71734306/200058060-a3574d25-dda4-4ba1-9287-d2a060639c2e.png)
 ![Meal Planning 1 4](https://user-images.githubusercontent.com/71734306/200058062-d010b950-18b4-4fcd-9244-86cf1a824ac4.png)
 
+### Meal Planning Mockup 2 Overview (Covers: Building a Meal Plan through Recipes and seeing combined ingredients-recipes layout)
+
+![image](https://user-images.githubusercontent.com/71734306/204345035-7cfbc1f8-5d4b-4688-a572-c62e090f410b.png)
+
 ### Meal Planning Mockup 2 (Covers: Building a Meal Plan through Recipes and seeing combined ingredients-recipes layout)
  
 ![Meal Planning 2 1](https://user-images.githubusercontent.com/71734306/200058246-7740ef64-39ea-4367-baac-cde64fef7ea6.png)
 ![Meal Planning 2 2](https://user-images.githubusercontent.com/71734306/200058250-c911c055-a1d3-4d2e-9003-c20bdc26a181.png)
 ![Meal Planning 2 3](https://user-images.githubusercontent.com/71734306/200058253-02057986-fd8b-4cae-9fee-53326faa22c2.png)
 ![Meal Planning 2 4](https://user-images.githubusercontent.com/71734306/200058254-e28ad9c2-95cd-4a53-b43e-9699b6e6799d.png)
+
+### Shopping List Mockup Overview (Covers: Building a Shopping List, Checking Off Items, Sorting Shopping Lists and Sending Shopping List Items to Storage)
+
+![image](https://user-images.githubusercontent.com/71734306/204343563-386161cf-42ce-4da9-8076-f8dc07793ee6.png)
 
 ### Shopping List Mockup (Covers: Building a Shopping List, Checking Off Items, Sorting Shopping Lists and Sending Shopping List Items to Storage)
 
