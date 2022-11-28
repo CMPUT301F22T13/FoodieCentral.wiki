@@ -67,6 +67,8 @@
 
 ### Ingredients Mockup 1 (Covers: Sorting Ingredients, Viewing Ingredients, Editing Ingredients)
 
+**User Stories covered: US 01.02.01, US 01.03.01, US 01.05.01, US 01.06.01**
+
 ![Ingredients Mockup 1 1](https://user-images.githubusercontent.com/71734306/200056546-3bea22aa-e331-4553-b567-098a617a8466.png)
 ![Ingredients Mockup 1 2](https://user-images.githubusercontent.com/71734306/200056535-55967f3d-9b0f-4b6a-af9a-961fc914502d.png)
 ![Ingredients Mockup 1 3](https://user-images.githubusercontent.com/71734306/200056536-de4e453e-2518-4e3b-8210-6014b45fff80.png)
@@ -81,6 +83,8 @@
 ![image](https://user-images.githubusercontent.com/71734306/204343180-5fedef13-4c67-4c4c-997f-95e5e9d8a7f7.png)
 
 ### Ingredients Mockup 2 (Covers: Adding a new Ingredient, Deleting Ingredients)
+
+**User Stories covered: US 01.01.01, US 01.04.01**
 
 ![Ingredients Mockup 2 1](https://user-images.githubusercontent.com/71734306/200057544-26257a7f-bc93-42ee-a7ae-c1c164e080df.png)
 ![Ingredients Mockup 2 2](https://user-images.githubusercontent.com/71734306/200057545-3c67e243-b6fc-45b9-9ff4-6e2186ea44aa.png)
@@ -100,6 +104,8 @@
 
 ### Recipe Mockup 1 (Covers: Sorting Recipes, Viewing Recipes, Editing Recipes)
 
+**User Stories covered: US 02.03.01, US 02.04.01, US 02.05.01, US 02.06.01, US 02.07.01, US 02.08.01**
+
 ![Recipe Mockup 1 1](https://user-images.githubusercontent.com/71734306/200058503-59389834-ccad-42f7-804c-6d9be3d6ee04.png)
 ![Recipe Mockup 1 2](https://user-images.githubusercontent.com/71734306/200058505-10d9c510-98d2-4bcc-9f6a-35a8adc65af4.png)
 ![Recipe Mockup 1 3](https://user-images.githubusercontent.com/71734306/200058506-5fa758eb-442c-439d-9234-d174661ab404.png)
@@ -114,6 +120,8 @@
 
 ### Recipe Mockup 2 (Covers: Adding a Recipe)
 
+**User Stories covered: US 02.01.01, US 02.02.01**
+
 ![Recipe Mockup 2 1](https://user-images.githubusercontent.com/71734306/200058642-d4e512aa-5861-47f6-b098-016f17cb20d2.png)
 ![Recipe Mockup 2 2](https://user-images.githubusercontent.com/71734306/200058645-2b417b36-928e-4882-bcb9-b84a2ff82239.png)
 ![Recipe Mockup 2 3](https://user-images.githubusercontent.com/71734306/200058647-02d3992f-aede-415d-b33b-4ed11d2d0f53.png)
@@ -126,6 +134,8 @@
 
 ### Meal Planning Mockup 1 (Covers: Building a Meal Plan through Ingredients)
 
+**User Stories covered: US 03.01.01, US 03.02.01**
+
 ![Meal Planning 1 1](https://user-images.githubusercontent.com/71734306/200058054-fa7f2757-2c69-49d2-9013-268084b11a09.png)
 ![Meal Planning 1 2](https://user-images.githubusercontent.com/71734306/200058058-23d26c33-ca2a-48bb-84a4-304612d3c0bb.png)
 ![Meal Planning 1 3](https://user-images.githubusercontent.com/71734306/200058060-a3574d25-dda4-4ba1-9287-d2a060639c2e.png)
@@ -136,6 +146,8 @@
 ![image](https://user-images.githubusercontent.com/71734306/204345035-7cfbc1f8-5d4b-4688-a572-c62e090f410b.png)
 
 ### Meal Planning Mockup 2 (Covers: Building a Meal Plan through Recipes and seeing combined ingredients-recipes layout)
+
+**User Stories covered: US 03.01.01**
  
 ![Meal Planning 2 1](https://user-images.githubusercontent.com/71734306/200058246-7740ef64-39ea-4367-baac-cde64fef7ea6.png)
 ![Meal Planning 2 2](https://user-images.githubusercontent.com/71734306/200058250-c911c055-a1d3-4d2e-9003-c20bdc26a181.png)
@@ -147,6 +159,8 @@
 ![image](https://user-images.githubusercontent.com/71734306/204343563-386161cf-42ce-4da9-8076-f8dc07793ee6.png)
 
 ### Shopping List Mockup (Covers: Building a Shopping List, Checking Off Items, Sorting Shopping Lists and Sending Shopping List Items to Storage)
+
+**User Stories covered: US 04.01.01, US 04.02.01, US 04.03.01, US 04.04.01, US 04.05.01**
 
 ![Shopping List Mockup 1 1](https://user-images.githubusercontent.com/71734306/200058973-d6e0791d-1d01-4753-ab6c-d2d5388074ff.png)
 ![Shopping List Mockup 1 2](https://user-images.githubusercontent.com/71734306/200058975-4199d82f-d5c1-4211-a825-46e5bec5883d.png)
