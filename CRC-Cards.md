@@ -1,21 +1,7 @@
-<img width="521" alt="register-activity" src="https://user-images.githubusercontent.com/114706929/200077985-90a32123-35c7-402e-86e0-e9b120892ede.png">
-<img width="520" alt="add-edit-view-ingredient-fragment" src="https://user-images.githubusercontent.com/114706929/200077989-6004cb25-1ff8-4f48-ab3a-cc982c87ced7.png">
-<img width="520" alt="add-edit-view-recipes-fragment" src="https://user-images.githubusercontent.com/114706929/200077990-00586b0a-6ab9-43a0-9e1e-53417f187d75.png">
-<img width="519" alt="firebase-dl" src="https://user-images.githubusercontent.com/114706929/200077992-c94b57fb-b3a3-47cf-a0ea-a18a3a3d07d4.png">
-<img width="518" alt="ingredient-dl" src="https://user-images.githubusercontent.com/114706929/200077994-1a044038-ec05-4f01-8524-d4f05aa225e9.png">
-<img width="520" alt="ingredient-item" src="https://user-images.githubusercontent.com/114706929/200077995-cf78269a-cbb8-4a70-8b58-e1af20e646c1.png">
-<img width="521" alt="ingredient-list-adapter" src="https://user-images.githubusercontent.com/114706929/200077996-15334ef3-fa28-48b4-a30b-0923b975b99e.png">
-<img width="518" alt="ingredient-storage" src="https://user-images.githubusercontent.com/114706929/200077997-5c477fec-44a9-4c63-9831-57b80ac5c78d.png">
-<img width="520" alt="ingredient-storage-activity" src="https://user-images.githubusercontent.com/114706929/200077998-ffcab8e0-74ae-4180-8cd2-ed5c872b8774.png">
-<img width="521" alt="ingredient-storage-mainfragment" src="https://user-images.githubusercontent.com/114706929/200077999-e734bcce-bf74-4b10-8cd2-eb3ccbb1af14.png">
-<img width="517" alt="meal-plan-dl" src="https://user-images.githubusercontent.com/114706929/200078003-b401980d-8f3e-4e4a-9139-9618a19e4bae.png">
-<img width="520" alt="meal-plan-item" src="https://user-images.githubusercontent.com/114706929/200078006-04332ebb-b019-4cc2-9126-d77543cdaa68.png">
-<img width="520" alt="meal-plan-storage" src="https://user-images.githubusercontent.com/114706929/200078008-f1d370ae-33c9-4486-9749-0b58cbe38421.png">
-<img width="519" alt="recipe-dl" src="https://user-images.githubusercontent.com/114706929/200078009-c6734e8d-4cda-4a90-9ade-c48e61336617.png">
-<img width="518" alt="recipe-item" src="https://user-images.githubusercontent.com/114706929/200078012-509da1dd-764f-49c3-a878-d1a4902675ea.png">
-<img width="520" alt="recipe-list-array-adapter" src="https://user-images.githubusercontent.com/114706929/200078014-8df931a9-5051-4279-ba7d-d4e3180036b2.png">
-<img width="520" alt="recipe-storage" src="https://user-images.githubusercontent.com/114706929/200078016-52d458a3-7ce5-460d-9308-1f48a3e503f4.png">
-<img width="518" alt="recipe-storage-activity" src="https://user-images.githubusercontent.com/114706929/200078019-0790c8db-851f-4e7d-9531-a63c3512c2ea.png">
-<img width="518" alt="recipe-storage-fragment" src="https://user-images.githubusercontent.com/114706929/200078021-91afe0fd-9600-4384-8a07-87948a293937.png">
-<img width="518" alt="shopping-list-storage" src="https://user-images.githubusercontent.com/114706929/200078022-1435910b-858d-46b2-86ad-0e72c9e07aa8.png">
-<img width="521" alt="login-activity" src="https://user-images.githubusercontent.com/114706929/200078024-4a1f0b28-467d-44ce-8ed4-9bac38f94403.png">
+
+
+
+[FoodieCenteral CRC Cards.pdf](https://github.com/CMPUT301F22T13/GROUP13-MEAL-PLANNING-PROJECT/files/10100885/FoodieCenteral.CRC.Cards.pdf)
+
+
+
