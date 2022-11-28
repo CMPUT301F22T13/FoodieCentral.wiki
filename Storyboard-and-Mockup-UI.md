@@ -104,7 +104,7 @@
 
 ### Recipe Mockup 1 (Covers: Sorting Recipes, Viewing Recipes, Editing Recipes)
 
-**User Stories covered: US 02.03.01, US 02.04.01, US 02.05.01, US 02.06.01, US 02.07.01, US 02.08.01**
+**User Stories covered: US 02.02.01, US 02.03.01, US 02.04.01, US 02.05.01, US 02.06.01, US 02.07.01, US 02.08.01**
 
 ![Recipe Mockup 1 1](https://user-images.githubusercontent.com/71734306/200058503-59389834-ccad-42f7-804c-6d9be3d6ee04.png)
 ![Recipe Mockup 1 2](https://user-images.githubusercontent.com/71734306/200058505-10d9c510-98d2-4bcc-9f6a-35a8adc65af4.png)
@@ -120,7 +120,7 @@
 
 ### Recipe Mockup 2 (Covers: Adding a Recipe)
 
-**User Stories covered: US 02.01.01, US 02.02.01**
+**User Stories covered: US 02.01.01**
 
 ![Recipe Mockup 2 1](https://user-images.githubusercontent.com/71734306/200058642-d4e512aa-5861-47f6-b098-016f17cb20d2.png)
 ![Recipe Mockup 2 2](https://user-images.githubusercontent.com/71734306/200058645-2b417b36-928e-4882-bcb9-b84a2ff82239.png)
