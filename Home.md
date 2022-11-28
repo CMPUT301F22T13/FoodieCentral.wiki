@@ -1,4 +1,4 @@
-Welcome to the GROUP13-MEAL-PLANNING-PROJECT wiki!
+Welcome to the FoodieCentral wiki!
 
 This project is about building a meal planning app where the user can add ingredients, build recipes and then finally build a meal plan to their discretion.
 
