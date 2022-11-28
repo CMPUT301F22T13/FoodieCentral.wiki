@@ -14,4 +14,4 @@ Created and assigned the presentation for the final demonstration of the product
 
 Completed Issue # 83 and 83, so Meal Planning had a UI and object class in place.
 
-Significant progress was made on Issue # 79 and # 80, so Shopping List had an object class created. Most of the user story described functionality for the Shopping List has been created in the UI save for adding ingredients into the Ingredient Storage
+Significant progress was made on Issue # 79 and # 80, so Shopping List had an object class created. Most of the user story described functionality for the Shopping List has been created in the UI save for adding ingredients into the Ingredient Storage.
