@@ -1,9 +1,9 @@
 **NOTE: Please zoom in to see some of the text, or access external links for better clarity! Mockups are below towards the end of the page**
 
-# Storyboard[ (external Figma link is here)](https://www.figma.com/file/aNnyyoe332ZY5qEzwLSJWB/Meal-Prep-Storyboard-Updated?node-id=0%3A1)
+# Storyboard[ (external Figma link is here)](https://www.figma.com/file/aNnyyoe332ZY5qEzwLSJWB/Meal-Prep-Storyboard-Updated?node-id=0%3A1&t=dXLoe7s77YkDYVZc-1)
 
 ### Storyboard Overview:
-![image](https://user-images.githubusercontent.com/71734306/204386733-7412ec4e-7d0f-4877-a08f-f0e1695b01f0.png)
+![image](https://user-images.githubusercontent.com/71734306/204387482-88370144-c3d5-4e9a-b3ba-721e628df112.png)
 
 
 ### Title Screen:
